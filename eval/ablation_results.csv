@@ -1,0 +1,3 @@
+run,changed_variable,accuracy_25,accuracy_pct,hallucinations_25,avg_latency_sec
+baseline_topk4,top_k=4,21,84.0,0,15.05
+ablation_topk6,top_k=6,20,80.0,0,16.23
